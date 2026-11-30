@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Матвей Рахматуллин — dj, продюсер, музыкальные программы с детьми</title>
-<meta name="description" content="Диджей и продюсер. Музыкальные лаборатории и иммерсивные программы для детей и подростков: ИСКРА КЭМП, лагерь ПОТОК.">
+<meta name="description" content="Диджей и продюсер. Музыкальные лаборатории и иммерсивные программы для детей и подростков: ИСКРА КЭМП, лагерь ПОТОК, «Молодость» на Байкале.">
 <style>
 @font-face{font-family:Inter;src:url(fonts/Inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Inter;src:url(fonts/Inter-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -32,7 +32,6 @@ a{color:var(--accent)}
 section{padding:64px 0;border-top:1px solid var(--line)}
 section:first-of-type{border-top:0}
 
-/* header */
 header{padding:56px 0 48px}
 .brand{font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:clamp(30px,6vw,52px);letter-spacing:-.03em;line-height:1}
 .sub{font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-top:12px}
@@ -47,25 +46,22 @@ header{padding:56px 0 48px}
 .btn.solid{background:var(--accent);color:var(--bg)}
 .btn.solid:hover{opacity:.85}
 
-/* hero photo */
 .hero{margin-top:40px;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#ddd}
 .hero img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
 
-/* stats */
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;background:var(--line);border-radius:12px;overflow:hidden;margin-top:36px}
 .stat{background:var(--card);padding:22px 20px}
 .stat b{display:block;font-family:"Inter Display",Inter,sans-serif;font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1}
 .stat span{display:block;font-size:13px;color:var(--muted);margin-top:7px;line-height:1.35}
 
-/* gallery */
 .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
-@media(max-width:820px){.gallery{grid-template-columns:repeat(2,1fr)}}
 .gallery figure{border-radius:12px;overflow:hidden;background:#ddd;aspect-ratio:4/5}
 .gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:.35s}
 .gallery figure:hover img{transform:scale(1.03)}
 .gallery figcaption{font-size:13px;color:var(--muted);padding:9px 2px 0;line-height:1.35}
+.gallery.three{grid-template-columns:repeat(3,1fr)}
+.gallery.wide figure{aspect-ratio:3/4}
 
-/* audio */
 .tracks{display:flex;flex-direction:column;gap:10px;margin-top:26px}
 .track{background:var(--card);border-radius:12px;padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
 .track .meta{flex:1;min-width:200px}
@@ -73,14 +69,12 @@ header{padding:56px 0 48px}
 .track .meta span{font-size:13px;color:var(--muted)}
 .track audio{width:100%;max-width:320px;height:36px}
 
-/* two column */
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;margin-top:28px}
 .card{background:var(--card);border-radius:12px;padding:24px}
 .card ul{list-style:none;display:flex;flex-direction:column;gap:9px;margin-top:12px}
 .card li{font-size:15px;line-height:1.45;padding-left:18px;position:relative}
 .card li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
 
-/* sets */
 .sets{display:flex;flex-direction:column;margin-top:24px}
 .set{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;padding:15px 0;border-bottom:1px solid var(--line)}
 .set b{font-weight:600;font-size:16px;min-width:210px}
@@ -92,9 +86,11 @@ footer{padding:56px 0 72px;border-top:1px solid var(--line)}
 footer .btn{margin-top:20px}
 .fine{font-size:13px;color:var(--muted);margin-top:26px;max-width:66ch}
 
+@media(max-width:820px){.gallery{grid-template-columns:repeat(2,1fr)}.gallery.three{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){
   section{padding:48px 0}
   .set b{min-width:100%}
+  .gallery{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
@@ -111,8 +107,8 @@ footer .btn{margin-top:20px}
   <div class="hero"><img src="img/00-hero.jpg" alt="Матвей Рахматуллин за диджейским пультом"></div>
   <div class="stats">
     <div class="stat"><b>5 лет</b><span>в событиях, 80+ проектов</span></div>
-    <div class="stat"><b>3 смены</b><span>в детских лагерях как музыкальный педагог</span></div>
-    <div class="stat"><b>9 треков</b><span>написаны детьми в лаборатории за смену</span></div>
+    <div class="stat"><b>4 смены</b><span>в детских лагерях как музыкальный педагог</span></div>
+    <div class="stat"><b>19 записей</b><span>написаны детьми за смены</span></div>
     <div class="stat"><b>20 сетов</b><span>записано и выложено</span></div>
   </div>
 </header>
@@ -122,12 +118,16 @@ footer .btn{margin-top:20px}
     <div class="label">музыка с детьми</div>
     <h2>Лаборатория, где трек пишут сами</h2>
     <p>Я не привожу готовую программу, которую дети смотрят со стороны. Я привожу инструменты и студию, и дальше мы вместе пишем музыку: разбираем, из чего состоит трек, придумываем текст, собираем аранжировку, записываем и играем это на сцене в последний вечер смены. Кто-то первый раз в жизни держит микрофон, кто-то первый раз слышит свой голос в колонках — и это ровно тот момент, ради которого всё делается.</p>
-    <p style="margin-top:16px">За три смены в лагерях ИСКРА КЭМП и ПОТОК дети написали девять треков — целиком, от строчки до финального микса. Ниже три из них.</p>
+    <p style="margin-top:16px">За смены в лагерях дети написали девятнадцать записей — от коротких джинглов до треков на шесть минут. Ниже четыре из них.</p>
 
     <div class="tracks">
       <div class="track">
-        <div class="meta"><b>ИСКРА never sleeps</b><span>гимн смены, 4:00 — придуман и записан детьми</span></div>
-        <audio controls preload="none" src="audio/iskra-never-sleeps.mp3"></audio>
+        <div class="meta"><b>Kaluka jam</b><span>6:37 — Алиса, Аня и Миша играют на калюке</span></div>
+        <audio controls preload="none" src="audio/kaluka-jam.mp3"></audio>
+      </div>
+      <div class="track">
+        <div class="meta"><b>Nature ambient</b><span>10:32 — все вместе, поле и лес вокруг</span></div>
+        <audio controls preload="none" src="audio/nature-ambient.mp3"></audio>
       </div>
       <div class="track">
         <div class="meta"><b>Музлаборатория</b><span>2:58 — коллективный трек, собранный за три занятия</span></div>
@@ -139,37 +139,51 @@ footer .btn{margin-top:20px}
       </div>
     </div>
 
-    <div class="gallery">
-      <figure><img src="img/01-craft.jpg" alt="Работа с детьми за общим столом"><figcaption>Мастерская: пишем текст будущего трека</figcaption></figure>
+    <div class="gallery wide" style="margin-top:36px">
+      <figure><img src="img/01-iskra-night.jpg" alt="Диджейский пульт на столе под открытым небом"><figcaption>Перед рассветом, поле у сцены</figcaption></figure>
       <figure><img src="img/02-lab.jpg" alt="Музыкальная лаборатория: инструменты и ноутбук"><figcaption>Лаборатория: калюка, гусли, ноутбук</figcaption></figure>
       <figure><img src="img/03-leshiy.jpg" alt="В костюме персонажа на берегу"><figcaption>Леший — один из персонажей смены</figcaption></figure>
-      <figure><img src="img/04-stage.jpg" alt="Сцена лагеря"><figcaption>Сцена, на которой всё заканчивается</figcaption></figure>
+      <figure><img src="img/04-iskra-guitar.jpg" alt="Репетиция под навесом"><figcaption>Репетиция: разучиваем партию</figcaption></figure>
     </div>
 
     <div class="cols" style="margin-top:36px">
       <div class="card">
         <h3>Что делаю в лагере</h3>
         <ul>
-          <li>Музыкальная лаборатория: 6 занятий за смену, от ритма до готового трека</li>
+          <li>Музыкальная лаборатория: цикл занятий за смену, от ритма до готового трека</li>
           <li>Запись и сведение детских треков, финальный микс</li>
           <li>Диджейские сеты на вечерних событиях, включая детские треки в программе</li>
-          <li>Персонажи и иммерсивные моменты — Леший, DJ Нептун, DJ Шурале</li>
-          <li>Кинопоказы: настройка проектора и звука, вечернее кино</li>
+          <li>Персонажи и театрализованные интервенции — Леший, DJ Нептун, DJ Шурале</li>
+          <li>Вечернее кино: проектор, звук, показ</li>
         </ul>
       </div>
       <div class="card">
         <h3>Проекты</h3>
         <ul>
-          <li><b>ИСКРА КЭМП</b> — две смены 2026, музыкальная лаборатория</li>
-          <li><b>Лагерь ПОТОК</b> — первый поток, наставник</li>
-          <li><b>Волосово</b> — команда смены, музыкальная часть</li>
-          <li><b>Фестиваль «Удачное»</b> — музыкальная программа и кинопоказ</li>
+          <li><b>ИСКРА КЭМП</b> — две смены 2026 и фестиваль «Удачное»: музыкальная лаборатория, сеты, кино</li>
+          <li><b>Лагерь ПОТОК</b>, программа «Рождение легенд» — первый поток, наставник</li>
+          <li><b>«Молодость», Байкал</b> — семейный выезд, август 2026</li>
         </ul>
         <div class="btns" style="margin-top:20px">
           <a class="btn" href="https://iskra.camp" target="_blank" rel="noopener">iskra.camp</a>
           <a class="btn" href="https://camp.vpotok.ru" target="_blank" rel="noopener">camp.vpotok.ru</a>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="label">«молодость» · байкал · август 2026</div>
+    <h2>Две недели на берегу</h2>
+    <p>Семейный выезд на Байкале: дети, родители и команда жили вместе две недели, и программа шла параллельно — детская часть и взрослая, с общими точками. Я был музыкантом и отвечал за театрализованные интервенции: вёл детский трек вместе с командой, собирал вечеринку для взрослых с конкурсами и плейлистом, играл на закатах.</p>
+    <p style="margin-top:16px">Из этой смены хорошо помню два вечера. Теневое представление, которое собрали с детьми почти без реквизита — только экран и свет, и зал, который сидел тихо до последней минуты. И обрядовое дерево на песке: разноцветные ленты, десяток детей и взрослых, которые впервые в жизни водят хоровод, потому что рядом никто не сказал, что это несерьёзно.</p>
+
+    <div class="gallery three" style="margin-top:32px">
+      <figure><img src="img/05-baikal-beach.jpg" alt="Группа идёт по берегу Байкала на закате"><figcaption>Вечерний выход на берег</figcaption></figure>
+      <figure><img src="img/06-baikal-theatre.jpg" alt="Теневое представление на экране"><figcaption>Теневое представление: экран и свет</figcaption></figure>
+      <figure><img src="img/07-baikal-maypole.jpg" alt="Обрядовое дерево с лентами на песке"><figcaption>Обрядовое дерево: ленты и хоровод</figcaption></figure>
     </div>
   </div>
 </section>
@@ -246,7 +260,7 @@ footer .btn{margin-top:20px}
       <a class="btn solid" href="https://t.me/matveyrahmatullin">t.me/matveyrahmatullin</a>
       <a class="btn" href="mailto:zachemprodukty@yandex.ru">zachemprodukty@yandex.ru</a>
     </div>
-    <p class="fine">Матвей Рахматуллин · ИП · Москва. Фотографии сделаны в детских лагерях ИСКРА КЭМП, ПОТОК и на фестивале «Удачное» и публикуются с согласия организаторов.</p>
+    <p class="fine">Матвей Рахматуллин · ИП · Москва. Фотографии сделаны в детских лагерях ИСКРА КЭМП, ПОТОК и на выезде «Молодость» на Байкале и публикуются с согласия организаторов.</p>
   </div>
 </footer>
 
