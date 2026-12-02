@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Матвей Рахматуллин - dj и продюсер событий</title>
+<meta name="description" content="Диджей и продюсер. House, garage, breaks, acid. Пять лет в событиях, 80+ проектов, бюджеты до 4 млн ₽. Диджейские сеты, живой сет с народными инструментами, иммерсивные программы.">
+<style>
+@font-face{font-family:Inter;src:url(fonts/Inter-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Inter Display";src:url(fonts/InterDisplay-ExtraBold.woff2) format("woff2");font-weight:800;font-display:swap}
+
+:root{
+  --bg:#f4f2ec; --ink:#1d2419; --accent:#4a6b2a; --muted:#6a7163; --line:#d6d6cb; --card:#ffffff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);
+  font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:940px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Inter Display",Inter,sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(26px,4vw,38px);margin-bottom:14px}
+h3{font-size:19px;margin-bottom:8px;letter-spacing:-.01em}
+p{max-width:64ch}
+a{color:var(--accent)}
+.label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+
+header{padding:56px 0 48px}
+.brand{font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:clamp(30px,6vw,52px);letter-spacing:-.03em;line-height:1}
+.sub{font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-top:12px}
+.lead{font-size:clamp(18px,2.4vw,22px);line-height:1.45;margin-top:26px;max-width:60ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.btn{
+  display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  text-decoration:none;padding:13px 22px;border-radius:99px;border:1px solid var(--accent);
+  color:var(--accent);background:transparent;transition:.15s;
+}
+.btn:hover{background:var(--accent);color:var(--bg)}
+.btn.solid{background:var(--accent);color:var(--bg)}
+.btn.solid:hover{opacity:.85}
+
+.hero{margin-top:40px;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#ddd}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;background:var(--line);border-radius:12px;overflow:hidden;margin-top:36px}
+.stat{background:var(--card);padding:22px 20px}
+.stat b{display:block;font-family:"Inter Display",Inter,sans-serif;font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:7px;line-height:1.35}
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.gallery figure{border-radius:12px;overflow:hidden;background:#ddd;aspect-ratio:4/5}
+.gallery figure.span{grid-column:1/-1;aspect-ratio:16/9}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block;transition:.35s}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figcaption{font-size:13px;color:var(--muted);padding:9px 2px 0;line-height:1.35}
+
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;margin-top:28px}
+.card{background:var(--card);border-radius:12px;padding:24px}
+.card ul{list-style:none;display:flex;flex-direction:column;gap:9px;margin-top:12px}
+.card li{font-size:15px;line-height:1.45;padding-left:18px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.card p{font-size:15px;color:var(--muted)}
+
+.sets{display:flex;flex-direction:column;margin-top:24px}
+.set{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.set b{font-weight:600;font-size:16px;min-width:210px}
+.set span{font-size:14px;color:var(--muted);flex:1}
+.set .btns{margin:0;gap:7px}
+.set .btn{padding:8px 15px;font-size:11px}
+
+footer{padding:56px 0 72px;border-top:1px solid var(--line)}
+footer .btn{margin-top:20px}
+.fine{font-size:13px;color:var(--muted);margin-top:26px;max-width:66ch}
+
+@media(max-width:820px){.gallery{grid-template-columns:repeat(2,1fr)}.gallery figure.span{grid-column:1/-1}}
+@media(max-width:640px){
+  section{padding:48px 0}
+  .set b{min-width:100%}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="brand">матвей<br>рахматуллин</div>
+  <div class="sub">dj · продюсер · event-продакшн</div>
+  <p class="lead">Пять лет делаю события: техническая дирекция, сметы, подрядчики и команды до десяти человек, больше восьмидесяти проектов и бюджеты до четырёх миллионов. Играю house, garage, breaks и acid, от фона на ужине до полного танцпола. Отдельно собираю живой сет с народными инструментами: калюка, рожок и гусли поверх электроники.</p>
+  <div class="btns">
+    <a class="btn solid" href="https://t.me/matveyrahmatullin">написать в телеграм</a>
+    <a class="btn" href="mailto:zachemprodukty@yandex.ru">zachemprodukty@yandex.ru</a>
+  </div>
+  <div class="hero"><img src="img/00-hero.jpg" alt="Матвей Рахматуллин за диджейским пультом"></div>
+  <div class="stats">
+    <div class="stat"><b>5 лет</b><span>в событиях, 80+ проектов</span></div>
+    <div class="stat"><b>до 4 млн ₽</b><span>бюджеты отдельных проектов</span></div>
+    <div class="stat"><b>20 сетов</b><span>записано и выложено</span></div>
+    <div class="stat"><b>10 человек</b><span>техническая команда в подчинении</span></div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="label">что можно заказать</div>
+    <h2>Форматы</h2>
+    <div class="cols" style="margin-top:8px">
+      <div class="card">
+        <h3>Диджейский сет</h3>
+        <p>1-4 часа. Свой пульт Pioneer DDJ-400 или техника площадки. Ужин, корпоратив, день рождения, афтепати. Выезды по России.</p>
+      </div>
+      <div class="card">
+        <h3>Живой сет с инструментами</h3>
+        <p>Калюка, рожок и гусли поверх электроники, 30-60 минут. Фестивали, презентации, ужины, открытые площадки. Не стилизация под фолк: инструменты в руках.</p>
+      </div>
+      <div class="card">
+        <h3>Диджей и ведущий</h3>
+        <p>Вечер под ключ: музыка, интерактивы внутри сета, живой номер с залом. Корпоративные и частные события.</p>
+      </div>
+      <div class="card">
+        <h3>Иммерсивная программа</h3>
+        <p>Сюжет, роли, реквизит, взаимодействие с гостями. Сценарная часть, подбор актёров и техническая дирекция на мне.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="label">фото</div>
+    <h2>Как это выглядит</h2>
+    <p>Сеты на открытых площадках, ночные сцены в поле, перформансы с реквизитом и теневые представления. Всё это я собираю и провожу сам, включая технику.</p>
+    <div class="gallery">
+      <figure><img src="img/01-iskra-night.jpg" alt="Диджейский пульт на столе под открытым небом"><figcaption>Открытая площадка, пульт и поле вместо стен</figcaption></figure>
+      <figure><img src="img/02-lab.jpg" alt="Стол с ноутбуком и оборудованием под навесом"><figcaption>Техническая точка: ноутбук, звук, свет</figcaption></figure>
+      <figure><img src="img/03-flowers.jpg" alt="Букет полевых цветов в руке"><figcaption>Перформанс с букетами: зрители собирают их прямо во время сета</figcaption></figure>
+      <figure class="span"><img src="img/04-performance.jpg" alt="Уличный перформанс с большим картонным реквизитом"><figcaption>Перформанс: реквизит больше самих артистов</figcaption></figure>
+      <figure class="span"><img src="img/06-baikal-theatre.jpg" alt="Теневое представление на экране"><figcaption>Теневое представление: экран, свет и звук</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="label">музыка</div>
+    <h2>Сеты</h2>
+    <p>house · uk garage · breaks · acid · jungle, 120-140 bpm. народные инструменты (калюка, рожок, гусли) дополняют мои миксы.</p>
+    <div class="sets">
+      <div class="set"><b>Казань, 015</b><span>acid, jungle, dnb · 44 мин</span>
+        <div class="btns"><a class="btn" href="https://youtu.be/TIVzJQgxtd8" target="_blank" rel="noopener">youtube</a><a class="btn" href="https://vk.ru/video-230911306_456239037?t=3m8s" target="_blank" rel="noopener">vk</a></div></div>
+      <div class="set"><b>Эллинг на Волге, 016</b><span>acid techno, breaks · 52 мин</span>
+        <div class="btns"><a class="btn" href="https://youtu.be/wfIxfTDAmSc" target="_blank" rel="noopener">youtube</a><a class="btn" href="https://vk.ru/video-230911306_456239039?t=28m7s" target="_blank" rel="noopener">vk</a></div></div>
+      <div class="set"><b>Юрта на Байкале, 018</b><span>silent house, acid dub · 34 мин</span>
+        <div class="btns"><a class="btn" href="https://youtu.be/NUu7dUhGjJI" target="_blank" rel="noopener">youtube</a><a class="btn" href="https://vk.ru/video-230911306_456239044?t=27m26s" target="_blank" rel="noopener">vk</a></div></div>
+      <div class="set"><b>Блины в Пономарёво</b><span>house, garage · 66 мин</span>
+        <div class="btns"><a class="btn" href="https://youtu.be/Oq64MS54MCA" target="_blank" rel="noopener">youtube</a><a class="btn" href="https://vk.ru/video-230911306_456239030?t=14m39s" target="_blank" rel="noopener">vk</a></div></div>
+    </div>
+    <div class="btns" style="margin-top:26px">
+      <a class="btn" href="https://youtube.com/@zachem_produkty" target="_blank" rel="noopener">все сеты на youtube</a>
+      <a class="btn" href="https://vkvideo.ru/@zachem_produkty/all" target="_blank" rel="noopener">все сеты во вконтакте</a>
+    </div>
+    <div class="cols" style="margin-top:36px">
+      <div class="card">
+        <h3>Что было</h3>
+        <ul>
+          <li>20 записанных сетов, от Байкала до Волги</li>
+          <li>5-часовой сет на тимбилдинге команды Avito</li>
+          <li>Постоянные выезды: фестиваль «Удачное», Байкал, деревни и гаражи вместо клубов</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Опыт в событиях</h3>
+        <ul>
+          <li>5 лет, 80+ проектов, бюджеты до 4 млн ₽</li>
+          <li>Сбер, Т-Банк, MR Group, ВДНХ, музей «Гараж», Мастерская Брусникина</li>
+          <li>Протокольные площадки: Национальный центр «Россия», ЦАТРА</li>
+          <li>Техническая дирекция, сметы, подрядчики, команды до 10 человек</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="label">как устроена работа</div>
+    <h2>Что беру на себя</h2>
+    <div class="cols" style="margin-top:8px">
+      <div class="card">
+        <h3>Техника и площадка</h3>
+        <p>Точка диджея: контроллер, ноутбук, кабели, резерв. Подбор, привоз, монтаж и демонтаж звука, света и микрофонов. Коммутация на месте: подключаюсь к вашей системе или привожу свою, всё проверяю до начала.</p>
+      </div>
+      <div class="card">
+        <h3>Документы</h3>
+        <p>ИП: договор, счёт, закрывающие, предоплата 50%. Смета до начала, а не после. Если у вас свои подрядчики, встраиваюсь в ваш тайминг и ваш пульт.</p>
+      </div>
+      <div class="card">
+        <h3>Что нужно от площадки</h3>
+        <p>Стол не меньше 120 × 60 см, розетка 220 В у точки диджея, два свободных линейных входа, если играю через ваш пульт. В гулком зале попрошу монитор на точку диджея.</p>
+      </div>
+      <div class="card">
+        <h3>Время</h3>
+        <p>Приезжаю заранее и собираюсь до прихода гостей. Если нужно посмотреть зал, приеду отдельно: по фотографиям техника не считается.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="label">контакты</div>
+    <h2>Давайте обсудим</h2>
+    <p>Расскажите про дату, площадку и задачу, соберу предложение и смету. Если нужно посмотреть зал, приеду.</p>
+    <div class="btns">
+      <a class="btn solid" href="https://t.me/matveyrahmatullin">t.me/matveyrahmatullin</a>
+      <a class="btn" href="mailto:zachemprodukty@yandex.ru">zachemprodukty@yandex.ru</a>
+    </div>
+    <p class="fine">Матвей Рахматуллин · ИП · Москва. Фотографии сделаны на выездных сетах и событиях.</p>
+  </div>
+</footer>
+
+</body>
+</html>
